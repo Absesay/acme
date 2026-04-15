@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Acme.Payments.Application/Acme.Payments.Application.csproj" />
+    <Project Path="src/Acme.Payments.Cli/Acme.Payments.Cli.csproj" />
+    <Project Path="src/Acme.Payments.Domain/Acme.Payments.Domain.csproj" />
+    <Project Path="src/Acme.Payments.Infrastructure/Acme.Payments.Infrastructure.csproj" />
+    <Project Path="src/Acme.Payments.WebApi/Acme.Payments.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Acme.Payments.Application.Tests/Acme.Payments.Application.Tests.csproj" />
+    <Project Path="tests/Acme.Payments.Domain.Tests/Acme.Payments.Domain.Tests.csproj" />
+    <Project Path="tests/Acme.Payments.IntegrationTests/Acme.Payments.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
