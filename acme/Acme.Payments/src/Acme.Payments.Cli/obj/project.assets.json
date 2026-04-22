@@ -1611,45 +1611,38 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\sesaya\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "/Users/abe/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Cli\\Acme.Payments.Cli.csproj",
+      "projectUniqueName": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Cli/Acme.Payments.Cli.csproj",
       "projectName": "Acme.Payments.Cli",
-      "projectPath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Cli\\Acme.Payments.Cli.csproj",
-      "packagesPath": "C:\\Users\\sesaya\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Cli\\obj\\",
+      "projectPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Cli/Acme.Payments.Cli.csproj",
+      "packagesPath": "/Users/abe/.nuget/packages/",
+      "outputPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Cli/obj/",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\sesaya\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "/Users/abe/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Application\\Acme.Payments.Application.csproj": {
-              "projectPath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Application\\Acme.Payments.Application.csproj"
+            "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Application/Acme.Payments.Application.csproj": {
+              "projectPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Application/Acme.Payments.Application.csproj"
             },
-            "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Domain\\Acme.Payments.Domain.csproj": {
-              "projectPath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Domain\\Acme.Payments.Domain.csproj"
+            "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Domain/Acme.Payments.Domain.csproj": {
+              "projectPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Domain/Acme.Payments.Domain.csproj"
             },
-            "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Infrastructure\\Acme.Payments.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Infrastructure\\Acme.Payments.Infrastructure.csproj"
+            "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Infrastructure/Acme.Payments.Infrastructure.csproj": {
+              "projectPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Infrastructure/Acme.Payments.Infrastructure.csproj"
             }
           }
         }
@@ -1664,7 +1657,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -1699,7 +1692,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

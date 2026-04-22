@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "HBN7Qi2hngs=",
+  "dgSpecHash": "lBXDOmIHwxw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Domain\\Acme.Payments.Domain.csproj",
+  "projectFilePath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Domain/Acme.Payments.Domain.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

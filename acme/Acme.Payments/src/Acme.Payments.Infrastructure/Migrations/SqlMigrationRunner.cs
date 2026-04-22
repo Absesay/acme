@@ -43,7 +43,7 @@ public sealed class SqlMigrationRunner
             .OrderBy(Path.GetFileName)
             .ToList();
 
-        var migrations = new List<SqlMigrationRunner>();
+        var migrations = new List<SqlMigration>();
 
         foreach (var file in files)
         {
@@ -83,7 +83,7 @@ public sealed class SqlMigrationRunner
         await using var cmd = new NpgsqlCommand(sql, conn);
         await using var reader = await cmd.ExecuteReaderAsync(ct);
 
-        while (await reader.GetString(ct))
+        while (await reader.ReadAsync(ct))
         {
             applied.Add(reader.GetString(0));
         }

@@ -1,0 +1,64 @@
+# JetBrains / VSCode
+.idea/
+.vscode/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# Test output
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Local configuration/secrets
+appsettings.Local.json
+.env
+.env.*
+
+# JavaScript / React
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# JS build/test output
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Tooling caches
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.turbo/
+.vite/

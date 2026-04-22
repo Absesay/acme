@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "Uks8S5fq3qA=",
+  "dgSpecHash": "SADHEl4sjwQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\src\\Acme.Payments.Infrastructure\\Acme.Payments.Infrastructure.csproj",
+  "projectFilePath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Infrastructure/Acme.Payments.Infrastructure.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\sesaya\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
-    "C:\\Users\\sesaya\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
-    "C:\\Users\\sesaya\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+    "/Users/abe/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "/Users/abe/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.0/microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "/Users/abe/.nuget/packages/npgsql/10.0.2/npgsql.10.0.2.nupkg.sha512"
   ],
   "logs": []
 }

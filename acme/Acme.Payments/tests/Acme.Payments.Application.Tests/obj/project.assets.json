@@ -393,6 +393,29 @@
         "build": {
           "build/net8.0/xunit.runner.visualstudio.props": {}
         }
+      },
+      "Acme.Payments.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Acme.Payments.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Acme.Payments.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Acme.Payments.Application.dll": {}
+        }
+      },
+      "Acme.Payments.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Acme.Payments.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Acme.Payments.Domain.dll": {}
+        }
       }
     }
   },
@@ -903,10 +926,22 @@
         "xunit.runner.visualstudio.3.1.4.nupkg.sha512",
         "xunit.runner.visualstudio.nuspec"
       ]
+    },
+    "Acme.Payments.Application/1.0.0": {
+      "type": "project",
+      "path": "../../src/Acme.Payments.Application/Acme.Payments.Application.csproj",
+      "msbuildProject": "../../src/Acme.Payments.Application/Acme.Payments.Application.csproj"
+    },
+    "Acme.Payments.Domain/1.0.0": {
+      "type": "project",
+      "path": "../../src/Acme.Payments.Domain/Acme.Payments.Domain.csproj",
+      "msbuildProject": "../../src/Acme.Payments.Domain/Acme.Payments.Domain.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Acme.Payments.Application >= 1.0.0",
+      "Acme.Payments.Domain >= 1.0.0",
       "Microsoft.NET.Test.Sdk >= 17.14.1",
       "coverlet.collector >= 6.0.4",
       "xunit >= 2.9.3",
@@ -914,37 +949,37 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\sesaya\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "/Users/abe/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\tests\\Acme.Payments.Application.Tests\\Acme.Payments.Application.Tests.csproj",
+      "projectUniqueName": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/tests/Acme.Payments.Application.Tests/Acme.Payments.Application.Tests.csproj",
       "projectName": "Acme.Payments.Application.Tests",
-      "projectPath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\tests\\Acme.Payments.Application.Tests\\Acme.Payments.Application.Tests.csproj",
-      "packagesPath": "C:\\Users\\sesaya\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sesaya\\dev\\myDev\\acme\\Acme.Payments\\tests\\Acme.Payments.Application.Tests\\obj\\",
+      "projectPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/tests/Acme.Payments.Application.Tests/Acme.Payments.Application.Tests.csproj",
+      "packagesPath": "/Users/abe/.nuget/packages/",
+      "outputPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/tests/Acme.Payments.Application.Tests/obj/",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\sesaya\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "/Users/abe/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Application/Acme.Payments.Application.csproj": {
+              "projectPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Application/Acme.Payments.Application.csproj"
+            },
+            "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Domain/Acme.Payments.Domain.csproj": {
+              "projectPath": "/Users/abe/Dev/RND/closedLoop/focus/projects/acme/acme/Acme.Payments/src/Acme.Payments.Domain/Acme.Payments.Domain.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -957,7 +992,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -996,7 +1031,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
